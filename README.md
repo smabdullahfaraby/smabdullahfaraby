@@ -11,7 +11,14 @@ An AIoT field probe and app for safe vegetables, ordered before harvest. Its **S
 
 ### ⚡ BioNode (co-founder)
 A containerised micro-refinery designed to turn six kinds of organic waste into vehicle fuel (BioCNG) and fertiliser, controlled by BioNode OS.
+**My role:** co-founder (business). I built the BioNode OS dashboard demo, the project documents and the website; Mohammed Towhiduzzaman leads the team.
 👉 [Document room and dashboard demo](https://smabdullahfaraby.github.io/bionode/)
+
+## What I'm working on next
+- 🔧 Building the **Krishok AI CES demo unit** with the Safe-Harvest Lock, for CES 2027 in Las Vegas (6–9 January 2027)
+- 🥬 Preparing a **paid safe-box pilot** with Dhaka families and Narsingdi farmers
+- 🧪 Testing the **spray witness** in the field and publishing the results in the [evidence log](https://github.com/smabdullahfaraby/krishok-ai---birikkhi-agri-tech-/blob/main/EVIDENCE.md)
+- ⚗️ Helping build BioNode's **first bench reactor**, to replace estimates with measured data
 
 ## What I work on
 Agri-tech · AIoT · product design · manufacturing and export · startup building
